@@ -2,8 +2,9 @@
 
 États issus du registre Notion consulté le 24 décembre 2026 ; ils ne prouvent pas déploiement ou disponibilité fonctionnelle.
 
-| Projet | État | Fiche | Démo / vidéo / dépôt |`n| Gestion Bar | À confirmer | [Fiche](../projects/gestion-bar/README.md) | À confirmer |
+| Projet | État | Fiche | Démo / vidéo / dépôt 
 | --- | --- | --- | --- |
+| Gestion Bar | À confirmer | [Fiche](../projects/gestion-bar/README.md) | À confirmer |
 | B-Manager | En développement | [Fiche](../projects/b-manager/README.md) | À confirmer |
 | B-Market | En développement | [Fiche](../projects/b-market/README.md) | À confirmer |
 | B-ID | En conception | [Fiche](../projects/b-id/README.md) | À confirmer |
@@ -19,4 +20,5 @@
 | Dav Cakes | À confirmer | [Fiche regroupée](../projects/client-work/README.md) | À confirmer |
 
 Visibilité des dépôts à confirmer. Les dépôts identifiés comme privés ne sont pas exposés. Projets supplémentaires non ajoutés sans validation.
+
 
