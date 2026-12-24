@@ -14,8 +14,9 @@ Portfolio professionnel de développeur. Les sources applicatives restent sépar
 | B-Note | À confirmer | [Fiche](projects/b-note/README.md) |
 | Titanium | En conception | [Fiche](projects/titanium/README.md) |
 | Groove-X | En conception | [Fiche](projects/groove-x/README.md) |
-| Réalisations client et complémentaires | À confirmer | [Fiche](projects/client-work/README.md) |
+| Gestion Bar | À confirmer | [Fiche](projects/gestion-bar/README.md) |`n| Réalisations client et complémentaires | À confirmer | [Fiche](projects/client-work/README.md) |
 
 États issus du registre Notion consulté le 24 décembre 2026 ; ils ne prouvent pas déploiement ou disponibilité. Voir docs/project-index.md et docs/demonstrations.md.
 
 Aucun code source privé n’est inclus. Les liens, contributions et détails inconnus restent à confirmer. Contact : à compléter après approbation.
+
